@@ -1,4 +1,5 @@
-No longer attributing quotes to anybody in the base set.
+## Quotes in flavour text
+We never use quotes in the flavour text of the base set.
 
 ## Periods
 Periods if there is more than one sentence
