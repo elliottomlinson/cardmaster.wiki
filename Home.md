@@ -1,1 +1,1 @@
-Welcome to the rpcg wiki!
+Welcome to the Cardmaster wiki
